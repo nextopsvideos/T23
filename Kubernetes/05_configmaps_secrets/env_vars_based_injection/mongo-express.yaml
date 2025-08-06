@@ -40,7 +40,7 @@ spec:
           valueFrom:
             secretKeyRef:
                name: mongodb-secret
-               key: mongo-web-username
+               key: mongo-web-password
         - name: ME_CONFIG_MONGODB_SERVER #[4]
           valueFrom:
             configMapKeyRef:
